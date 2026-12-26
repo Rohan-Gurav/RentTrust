@@ -1,5 +1,6 @@
 const mysql = require("mysql2");
 
+
 const db = mysql.createConnection({
     host: "localhost",
     user: "root",
@@ -9,6 +10,7 @@ const db = mysql.createConnection({
     allowPublicKeyRetrieval: true
 });
 
+
 db.connect((err) => {
     if (err) {
         console.log("Database connection failed:", err.message);
@@ -16,5 +18,6 @@ db.connect((err) => {
         console.log("MySQL Database Connected Successfully!");
     }
 });
+
 
 module.exports = db;
